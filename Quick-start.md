@@ -1,4 +1,4 @@
-### OSX 
+## OSX 
 Before you start the software, plug in your projector and extend your display to the right.
 
 To do so, open your display settings, select "Arrangements" and unable "Mirror Displays" as shown in the figure
@@ -15,7 +15,9 @@ If your using the random mode you can adjust the time each effect is going to be
 ![Musicbeam 2](http://musicbeam.zepplab.net/screenshots/Musicbeam_2.jpg)
 
 
-### Windows
+***
+
+## Windows
 Before you start the software, plug in your projector and extend your display to the right.
 To do so, open your display settings and extend the desktop as shown in the figure
 ![Windows](http://musicbeam.zepplab.net/screenshots/windows.png)
