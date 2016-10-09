@@ -17,6 +17,8 @@ SoundFlower comes with a easy to use installer for macOS. Just follow the instru
 Once installed, jump to your mac's sound preferences. You will find two new audio devices. Both a 2 and 64 channel input and output. Make sure you input is set to the **SoundFlower (2ch)**.
 ![macOS sound preferences](http://www.musicbeam.org/screenshots/soundflower/macOS_sound_preferences.png)
 
+### Audio MIDI Setup
+
 Next you need to bundle your output devices using **Audio MIDI Setup** a util that comes with macOS.
 ![Audio MIDI Setup](http://www.musicbeam.org/screenshots/soundflower/macOS_andio_midi_setup.png)
 
