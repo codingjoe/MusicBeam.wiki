@@ -1,4 +1,4 @@
-# HowTo setup a Virtual Audio Cable (VAC)?
+# How to setup a Virtual Audio Cable (VAC)
 
 ## Usecase
 
