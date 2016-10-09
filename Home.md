@@ -2,7 +2,9 @@ Welcome to the MusicBeam wiki!
 
 ## User Guide
 
-[[Quick Start]]
+1. [[Quick Start]]
+2. [How to setup a Virtual Audio Cable](How-to-setup-a-Virtual-Audio-Cable)
 
 ## Developer Guide
-[[Requirements]]
+
+1. [[Requirements]]
