@@ -1,8 +1,3 @@
-# MusicBeam Usage Guide
-
-MusicBeam is a multi-platform application that transforms a video projector into a simulated RGB laser light show. It listens to audio input in real-time, detects beats, and renders reactive light effects on a projector screen.
-
-
 ## Table of Contents
 
 - [Installation & Setup](#installation--setup)
