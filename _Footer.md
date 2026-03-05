@@ -1,0 +1,1 @@
+©️ Johannes Maron 2026, [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
